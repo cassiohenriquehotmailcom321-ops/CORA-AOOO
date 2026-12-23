@@ -1,0 +1,44 @@
+# ===== Coração Primordial =====
+
+# Habilidade 1 - Eco Primordial (botão direito)
+eco-cooldown-seconds: 25
+ghost-teleport-damage-hearts: 1.5   # dano do Teleporte Fantasma, em corações
+eco-adaptation-seconds: 30          # duração da Adaptação (30% menos dano)
+eco-undead-seconds: 60              # quanto tempo a segunda chance do Morto-Vivo fica armada
+raven-mark-seconds: 20
+
+# Habilidade 2 - Fragmentação (Shift + botão direito)
+fragmentation-cooldown-seconds: 50
+fragmentation-duration-seconds: 20
+
+# Habilidade 4 - Clear (botão esquerdo, ou bater em alguém)
+clear-cooldown-seconds: 20
+clear-range: 14                  # alcance do cone (blocos)
+clear-angle-degrees: 70          # abertura do cone
+clear-mode: kill                 # kill = elimina quem está à frente | inventory = só esvazia o inventário
+
+# Passiva - invencibilidade
+invincible: true
+invincible-mode: inventory       # inventory = em qualquer lugar do inventário | hand = só segurando
+# (a invencibilidade é suspensa durante a contagem da Auto Repartição, para dar chance de interromper)
+
+# Habilidade 3 - Auto Repartição (tecla F)
+countdown-seconds: 10
+wave-max-radius: 100         # até onde a onda de explosões chega (blocos)
+wave-break-blocks: true      # a onda destrói blocos?
+rain-window-seconds: 90      # tempo para os fragmentos caírem enquanto os jogadores renascem
+kill-user: true              # true = todos morrem, inclusive quem usou; false = o usuário sobra com meio coração
+keep-inventory-on-collapse: true   # false = quem morre na explosão perde os itens
+auto-respawn: true           # quem morre na explosão renasce sozinho (sem clicar em Renascer)
+
+# Dono de cada fragmento: o fragmento cai do céu perto dele, automaticamente.
+# Formato:  nick: relíquia   (ghost, chameleon, raven, zombie, sentinel, vampire, paradox, specter)
+fragment-owners:
+  Arcanjo_unknown: vampire
+  LegendGG: ghost
+  Ykzinn_HD: zombie
+  TrackyGG_: chameleon
+  itsKnerr: raven
+  DekuBR: sentinel
+  Olapo: paradox
+  D0GAOBR: specter

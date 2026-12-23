@@ -1,0 +1,14 @@
+name: Origem
+version: 1.0.0
+main: br.breach.origem.OrigemPlugin
+api-version: '1.21'
+description: Coracao Primordial - o item que originou todas as reliquias.
+commands:
+  origem:
+    description: Comandos do Coracao Primordial
+    usage: /origem <give|reset|reload> [jogador]
+    permission: origem.admin
+permissions:
+  origem.admin:
+    description: Usa os comandos do plugin Origem
+    default: op
